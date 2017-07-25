@@ -1,1 +1,1 @@
-This project is currently a WiP
+Welcome to the AI Wiki
